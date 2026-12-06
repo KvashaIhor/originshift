@@ -4479,6 +4479,38 @@
     "title": "/tree/main/data",
     "uniques": 1
    }
+  ],
+  "2026-12-06": [
+   {
+    "count": 12,
+    "path": "/KvashaIhor/originshift",
+    "title": "Overview",
+    "uniques": 6
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/src/originshift/corpus.py",
+    "title": "/blob/main/src/originshift/corpus.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/src/originshift/grammar.py",
+    "title": "/blob/main/src/originshift/grammar.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/tree/main/data",
+    "title": "/tree/main/data",
+    "uniques": 1
+   }
   ]
  }
 }
