@@ -1005,6 +1005,18 @@
     "referrer": "chatgpt.com",
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "count": 6,
+    "referrer": "github.com",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "referrer": "chatgpt.com",
+    "uniques": 1
+   }
   ]
  }
 }

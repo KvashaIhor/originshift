@@ -5101,6 +5101,68 @@
     "title": "/tree/main/data",
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "count": 7,
+    "path": "/KvashaIhor/originshift",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 2,
+    "path": "/KvashaIhor/originshift/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "uniques": 2
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/src/originshift/corpus.py",
+    "title": "/blob/main/src/originshift/corpus.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/src/originshift/ingest.py",
+    "title": "/blob/main/src/originshift/ingest.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/blob/main/src/originshift/parse_102.py",
+    "title": "/blob/main/src/originshift/parse_102.py",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/discussions/1",
+    "title": "/discussions/1",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/pulls",
+    "title": "/pulls",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/releases/tag/v0.3.0",
+    "title": "/releases/tag/v0.3.0",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/tree/main/data",
+    "title": "/tree/main/data",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/tree/main/examples",
+    "title": "/tree/main/examples",
+    "uniques": 1
+   }
   ]
  }
 }
