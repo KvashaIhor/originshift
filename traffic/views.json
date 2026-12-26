@@ -639,6 +639,16 @@
    "count": 1,
    "timestamp": "2026-12-22T00:00:00Z",
    "uniques": 1
+  },
+  {
+   "count": 0,
+   "timestamp": "2026-12-23T00:00:00Z",
+   "uniques": 0
+  },
+  {
+   "count": 0,
+   "timestamp": "2026-12-24T00:00:00Z",
+   "uniques": 0
   }
  ]
 }
