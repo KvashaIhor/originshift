@@ -659,6 +659,11 @@
    "count": 110,
    "timestamp": "2026-12-26T00:00:00Z",
    "uniques": 42
+  },
+  {
+   "count": 12,
+   "timestamp": "2026-12-27T00:00:00Z",
+   "uniques": 8
   }
  ]
 }

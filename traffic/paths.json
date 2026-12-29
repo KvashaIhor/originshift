@@ -5623,6 +5623,32 @@
     "title": "/tree/main/src/originshift",
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "count": 6,
+    "path": "/KvashaIhor/originshift",
+    "title": "Overview",
+    "uniques": 5
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/discussions",
+    "title": "/discussions",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/tree/main/examples",
+    "title": "/tree/main/examples",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/KvashaIhor/originshift/tree/main/src/originshift",
+    "title": "/tree/main/src/originshift",
+    "uniques": 1
+   }
   ]
  }
 }
