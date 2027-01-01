@@ -1144,6 +1144,18 @@
     "referrer": "Google",
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "count": 4,
+    "referrer": "github.com",
+    "uniques": 3
+   },
+   {
+    "count": 1,
+    "referrer": "Google",
+    "uniques": 1
+   }
   ]
  }
 }
